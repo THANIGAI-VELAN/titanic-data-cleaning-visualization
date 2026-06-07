@@ -19,7 +19,6 @@ The goal of this project is to practice:
 * Matplotlib
 * Seaborn
 * NumPy
-* Jupyter Notebook
 
 ## Project Workflow
 
